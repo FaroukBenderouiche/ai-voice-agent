@@ -1,0 +1,13 @@
+# Ignore temporary folder
+temp/
+
+# Ignore your virtual environment folder
+myenv/
+
+# Ignore specific Python files you don't want to push
+app1.py
+contrain_1.py
+
+# Also useful to ignore Python cache and bytecode
+__pycache__/
+*.pyc
